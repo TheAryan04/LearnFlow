@@ -28,7 +28,7 @@ import DashboardLayout from '../../components/layout/DashboardLayout';
 import StatCard from '../../components/ui/StatCard';
 import SectionHeader from '../../components/ui/SectionHeader';
 import GlassCard from '../../components/ui/GlassCard';
-import Badge from '../../components/ui/Badge';
+import { Badge } from "../../components/ui/badge";
 import TiltCard from '../../components/ui/TiltCard';
 import FloatingElements from '../../components/ui/FloatingElements';
 import { formatINR, formatINRShort } from '../../utils/currency';
@@ -379,11 +379,10 @@ export default function AdminReports() {
                   <button
                     key={option.key}
                     onClick={() => setFormat(option.key)}
-                    className={`relative px-4 py-2 text-xs font-semibold rounded-2xl transition-colors duration-300 cursor-pointer ${
-                      isActiveFormat
-                        ? 'text-white'
-                        : 'text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent'
-                    }`}
+                    className={`relative px-4 py-2 text-xs font-semibold rounded-2xl transition-colors duration-300 cursor-pointer ${isActiveFormat
+                      ? 'text-white'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent'
+                      }`}
                   >
                     {isActiveFormat && (
                       <motion.span

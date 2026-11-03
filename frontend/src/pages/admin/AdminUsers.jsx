@@ -18,7 +18,7 @@ import DashboardLayout from '../../components/layout/DashboardLayout';
 import StatCard from '../../components/ui/StatCard';
 import SectionHeader from '../../components/ui/SectionHeader';
 import GlassCard from '../../components/ui/GlassCard';
-import Badge from '../../components/ui/Badge';
+import { Badge } from "../../components/ui/badge";
 import FloatingElements from '../../components/ui/FloatingElements';
 
 const reveal = {
@@ -143,9 +143,8 @@ export default function AdminUsers() {
           className="w-10 h-10 rounded-full object-cover ring-2 ring-white/70 dark:ring-white/10 shadow-soft"
         />
         <span
-          className={`absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full border-2 border-white dark:border-cardDark ${
-            (u.status || 'Active') === 'Active' ? 'bg-emerald-500' : 'bg-rose-500'
-          }`}
+          className={`absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full border-2 border-white dark:border-cardDark ${(u.status || 'Active') === 'Active' ? 'bg-emerald-500' : 'bg-rose-500'
+            }`}
         />
       </div>
       <div className="min-w-0">
@@ -177,11 +176,10 @@ export default function AdminUsers() {
       <button
         onClick={() => handleToggleStatus(u)}
         title={isActive ? 'Deactivate user' : 'Reactivate user'}
-        className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-all duration-300 ${
-          isActive
-            ? 'text-rose-600 dark:text-rose-400 hover:bg-rose-500/10'
-            : 'text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/10'
-        }`}
+        className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-all duration-300 ${isActive
+          ? 'text-rose-600 dark:text-rose-400 hover:bg-rose-500/10'
+          : 'text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/10'
+          }`}
       >
         {isActive ? <UserX className="w-3.5 h-3.5" /> : <UserCheck className="w-3.5 h-3.5" />}
         {isActive ? 'Deactivate' : 'Activate'}
@@ -241,11 +239,10 @@ export default function AdminUsers() {
                     <button
                       key={r}
                       onClick={() => setSelectedRole(r)}
-                      className={`relative shrink-0 px-4 py-2 text-xs font-semibold rounded-2xl transition-colors duration-300 cursor-pointer ${
-                        isActiveFilter
-                          ? 'text-white'
-                          : 'text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent'
-                      }`}
+                      className={`relative shrink-0 px-4 py-2 text-xs font-semibold rounded-2xl transition-colors duration-300 cursor-pointer ${isActiveFilter
+                        ? 'text-white'
+                        : 'text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent'
+                        }`}
                     >
                       {isActiveFilter && (
                         <motion.span

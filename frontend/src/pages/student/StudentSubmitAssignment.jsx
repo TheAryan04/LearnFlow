@@ -16,7 +16,7 @@ import { useToast } from '../../components/common/Toast';
 import QuillViewer from '../../components/common/QuillViewer';
 import DashboardLayout from '../../components/layout/DashboardLayout';
 import GlassCard from '../../components/ui/GlassCard';
-import Badge from '../../components/ui/Badge';
+import { Badge } from "../../components/ui/badge";
 import FloatingElements from '../../components/ui/FloatingElements';
 
 export default function StudentSubmitAssignment() {
@@ -172,8 +172,8 @@ export default function StudentSubmitAssignment() {
                     {selectedFile
                       ? selectedFile.name
                       : existingSub?.fileName
-                      ? `Current: ${existingSub.fileName}`
-                      : 'Drop your file here or click to browse'}
+                        ? `Current: ${existingSub.fileName}`
+                        : 'Drop your file here or click to browse'}
                   </p>
                   <p className="text-xs text-slate-400">Supports .zip, .pdf, .docx, .txt (Max 25MB)</p>
                 </label>

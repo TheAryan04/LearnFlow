@@ -16,7 +16,8 @@ import {
   Share2,
   ShieldCheck,
   Award,
-  Sparkles, ArrowRight } from 'lucide-react';
+  Sparkles, ArrowRight
+} from 'lucide-react';
 import { fetchCourseById } from '../../redux/slices/coursesSlice';
 import { enrolCourse, fetchEnrolments } from '../../redux/slices/enrolmentsSlice';
 import QuillViewer from '../../components/common/QuillViewer';
@@ -25,7 +26,7 @@ import Navbar from '../../components/layout/Navbar';
 import { useToast } from '../../components/common/Toast';
 import FloatingElements from '../../components/ui/FloatingElements';
 import GlassCard from '../../components/ui/GlassCard';
-import Badge from '../../components/ui/Badge';
+import { Badge } from "../../components/ui/badge";
 import { formatPrice } from '../../utils/currency';
 
 const reveal = {

@@ -18,7 +18,7 @@ import DashboardLayout from '../../components/layout/DashboardLayout';
 import SectionHeader from '../../components/ui/SectionHeader';
 import GlassCard from '../../components/ui/GlassCard';
 import TiltCard from '../../components/ui/TiltCard';
-import Badge from '../../components/ui/Badge';
+import { Badge } from "../../components/ui/badge";
 import EmptyState from '../../components/common/EmptyState';
 import FloatingElements from '../../components/ui/FloatingElements';
 
@@ -161,11 +161,10 @@ export default function StudentAssignments() {
 
                         <Link
                           to={`/student/assignments/${asg.id}/submit`}
-                          className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold transition-all group/btn ${
-                            isSubmitted
-                              ? 'glass hover:glass-strong'
-                              : 'bg-terra-600 text-white hover:shadow-glow'
-                          }`}
+                          className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold transition-all group/btn ${isSubmitted
+                            ? 'glass hover:glass-strong'
+                            : 'bg-terra-600 text-white hover:shadow-glow'
+                            }`}
                         >
                           <Upload className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
                           {isSubmitted ? 'Update Submission' : 'Submit Work'}

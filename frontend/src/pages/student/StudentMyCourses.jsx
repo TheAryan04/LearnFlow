@@ -9,7 +9,7 @@ import DashboardLayout from '../../components/layout/DashboardLayout';
 import SectionHeader from '../../components/ui/SectionHeader';
 import GlassCard from '../../components/ui/GlassCard';
 import TiltCard from '../../components/ui/TiltCard';
-import Badge from '../../components/ui/Badge';
+import { Badge } from "../../components/ui/badge";
 import ProgressBar from '../../components/common/ProgressBar';
 import EmptyState from '../../components/common/EmptyState';
 import FloatingElements from '../../components/ui/FloatingElements';
@@ -90,11 +90,10 @@ export default function StudentMyCourses() {
                 <button
                   key={tab.key}
                   onClick={() => setFilter(tab.key)}
-                  className={`flex-1 lg:flex-none px-5 py-2 text-xs font-bold rounded-xl capitalize transition-all cursor-pointer ${
-                    filter === tab.key
-                      ? 'bg-terra-600 text-white shadow-glow'
-                      : 'text-slate-600 dark:text-slate-300 hover:glass'
-                  }`}
+                  className={`flex-1 lg:flex-none px-5 py-2 text-xs font-bold rounded-xl capitalize transition-all cursor-pointer ${filter === tab.key
+                    ? 'bg-terra-600 text-white shadow-glow'
+                    : 'text-slate-600 dark:text-slate-300 hover:glass'
+                    }`}
                 >
                   {tab.label}
                 </button>
@@ -115,17 +114,15 @@ export default function StudentMyCourses() {
               <div className="hidden sm:flex items-center gap-1 p-1 glass-strong rounded-xl">
                 <button
                   onClick={() => setViewMode('grid')}
-                  className={`p-2 rounded-lg transition-all cursor-pointer ${
-                    viewMode === 'grid' ? 'bg-primary/20 text-primary' : 'text-slate-400'
-                  }`}
+                  className={`p-2 rounded-lg transition-all cursor-pointer ${viewMode === 'grid' ? 'bg-primary/20 text-primary' : 'text-slate-400'
+                    }`}
                 >
                   <Grid3x3 className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setViewMode('list')}
-                  className={`p-2 rounded-lg transition-all cursor-pointer ${
-                    viewMode === 'list' ? 'bg-primary/20 text-primary' : 'text-slate-400'
-                  }`}
+                  className={`p-2 rounded-lg transition-all cursor-pointer ${viewMode === 'list' ? 'bg-primary/20 text-primary' : 'text-slate-400'
+                    }`}
                 >
                   <List className="w-4 h-4" />
                 </button>
