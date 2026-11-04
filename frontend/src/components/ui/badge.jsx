@@ -1,34 +1,21 @@
-import * as React from "react"
-import { cva } from "class-variance-authority";
+import React from 'react';
 
-import { cn } from "@/lib/utils"
+const variants = {
+  default: 'bg-surface text-ink-700 border-rule',
+  primary: 'bg-terra-100 text-terra-700 border-terra-300',
+  accent: 'bg-terra-100 text-terra-700 border-terra-300',
+  success: 'bg-moss-100 text-moss-700 border-moss-200',
+  warning: 'bg-ochre-100 text-ochre-600 border-ochre-200',
+  danger: 'bg-rust-50 text-rust-600 border-rust-200',
+  info: 'bg-blue-100 text-blue-700 border-blue-200',
+};
 
-const badgeVariants = cva(
-  "inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
-  {
-    variants: {
-      variant: {
-        default:
-          "border-transparent bg-primary text-primary-foreground shadow hover:bg-primary/80",
-        secondary:
-          "border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        destructive:
-          "border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80",
-        outline: "text-foreground",
-      },
-    },
-    defaultVariants: {
-      variant: "default",
-    },
-  }
-)
+const sizes = { sm: 'text-[10px] px-2 py-0.5', md: 'text-xs px-2.5 py-1', lg: 'text-sm px-3 py-1.5' };
 
-function Badge({
-  className,
-  variant,
-  ...props
-}) {
-  return (<div className={cn(badgeVariants({ variant }), className)} {...props} />);
+export default function Badge({ children, variant = 'default', size = 'sm', className = '' }) {
+  return (
+    <span className={`inline-flex items-center justify-center rounded-full font-medium tracking-wide border ${variants[variant] || variants.default} ${sizes[size]} ${className}`}>
+      {children}
+    </span>
+  );
 }
-
-export { Badge, badgeVariants }
