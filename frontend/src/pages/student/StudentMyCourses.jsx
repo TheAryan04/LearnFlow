@@ -9,7 +9,7 @@ import DashboardLayout from '../../components/layout/DashboardLayout';
 import SectionHeader from '../../components/ui/SectionHeader';
 import GlassCard from '../../components/ui/GlassCard';
 import TiltCard from '../../components/ui/TiltCard';
-import { Badge } from "../../components/ui/badge";
+import Badge from "../../components/ui/Badge";
 import ProgressBar from '../../components/common/ProgressBar';
 import EmptyState from '../../components/common/EmptyState';
 import FloatingElements from '../../components/ui/FloatingElements';

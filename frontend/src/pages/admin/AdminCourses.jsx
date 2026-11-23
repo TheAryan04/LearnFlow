@@ -22,7 +22,7 @@ import DashboardLayout from '../../components/layout/DashboardLayout';
 import StatCard from '../../components/ui/StatCard';
 import SectionHeader from '../../components/ui/SectionHeader';
 import GlassCard from '../../components/ui/GlassCard';
-import { Badge } from "../../components/ui/badge";
+import Badge from "../../components/ui/Badge";
 import TiltCard from '../../components/ui/TiltCard';
 import FloatingElements from '../../components/ui/FloatingElements';
 

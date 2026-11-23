@@ -97,3 +97,6 @@ credentials.json
 
 # Runtime uploaded files (local filesystem storage)
 backend/uploads/
+
+qa-agent/
+/qa-agent

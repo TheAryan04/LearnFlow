@@ -26,7 +26,7 @@ import Navbar from '../../components/layout/Navbar';
 import { useToast } from '../../components/common/Toast';
 import FloatingElements from '../../components/ui/FloatingElements';
 import GlassCard from '../../components/ui/GlassCard';
-import { Badge } from "../../components/ui/badge";
+import Badge from "../../components/ui/Badge";
 import { formatPrice } from '../../utils/currency';
 
 const reveal = {

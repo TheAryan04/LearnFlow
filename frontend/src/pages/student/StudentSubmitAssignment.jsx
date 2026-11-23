@@ -16,7 +16,7 @@ import { useToast } from '../../components/common/Toast';
 import QuillViewer from '../../components/common/QuillViewer';
 import DashboardLayout from '../../components/layout/DashboardLayout';
 import GlassCard from '../../components/ui/GlassCard';
-import { Badge } from "../../components/ui/badge";
+import Badge from "../../components/ui/Badge";
 import FloatingElements from '../../components/ui/FloatingElements';
 
 export default function StudentSubmitAssignment() {
